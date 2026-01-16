@@ -1,0 +1,23 @@
+{
+  "compilerOptions": {
+    "target": "es2020",                       /* Modern JS özellikleri için */
+    "module": "commonjs",                     /* Node.js için standart */
+    "lib": ["es2020"],
+    "outDir": "./dist",                       /* Derlenen dosyalar buraya çıkar */
+    "rootDir": "./src",                       /* Kaynak kodların yeri */
+    "strict": true,                           /* Sıkı tip kontrolü (Güvenlik için) */
+    "noImplicitAny": false,                   /* 'any' hatalarını biraz gevşetir (Hızlı geliştirme için) */
+    "esModuleInterop": true,                  /* Modül uyumluluğu */
+    "skipLibCheck": true,                     /* Kütüphane içi tip hatalarını görmezden gel */
+    "forceConsistentCasingInFileNames": true,
+    
+    /* --- KRİTİK AYARLAR (Hataları Çözen Kısım) --- */
+    "baseUrl": ".",
+    "typeRoots": [
+      "./node_modules/@types",                /* Standart tipler */
+      "./src/types"                           /* Senin eklediğin özel tipler (express.d.ts) */
+    ]
+  },
+  "include": ["src/**/*"],                    /* src altındaki her şeye bak */
+  "exclude": ["node_modules", "**/*.spec.ts"]
+}

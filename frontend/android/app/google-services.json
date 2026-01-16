@@ -1,0 +1,62 @@
+{
+  "project_info": {
+    "project_number": "517592983338",
+    "project_id": "bitimsiz-2026",
+    "storage_bucket": "bitimsiz-2026.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:517592983338:android:2411a81537d5019151e053",
+        "android_client_info": {
+          "package_name": "com.bitimsiz.super_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "517592983338-614e86p6nmeiod10lhpkvn60oi5qb90q.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.bitimsiz.super_app",
+            "certificate_hash": "c8179c0de41184e384e87f51814acedd296ff808"
+          }
+        },
+        {
+          "client_id": "517592983338-kvndagsnchn86pfvetjbbeetq9n874li.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.bitimsiz.super_app",
+            "certificate_hash": "66dc2e4fcb7dfec4cf48a04e5fb2f5191ff6022d"
+          }
+        },
+        {
+          "client_id": "517592983338-8dcg3hdqneslt02f0oq7asak2pq4r557.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBaqtrIT06k-I478TjlwNZjLvBqlQdICyM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "517592983338-8dcg3hdqneslt02f0oq7asak2pq4r557.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "517592983338-0boelunebttk84qkvos88225kmgjh1mu.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.bitimsiz.superApp"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

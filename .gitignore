@@ -1,0 +1,29 @@
+# General
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.iml
+
+# Frontend (Flutter)
+/frontend/build/
+frontend/android/local.properties
+frontend/android/.gradle
+frontend/ios/.generated/
+frontend/ios/Flutter/Generated.xcconfig
+frontend/ios/Flutter/flutter_export_environment.sh
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+
+# Backend (Node.js)
+/backend/node_modules
+/backend/uploads
+/backend/logs
+backend/dist/
+backend/coverage/
+backend/.env
+backend/serviceAccountKey.json
+*.log

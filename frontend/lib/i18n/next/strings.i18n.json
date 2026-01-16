@@ -1,0 +1,224 @@
+{
+  "common": {
+    "ok": "OK",
+    "save": "Save",
+    "cancel": "Cancel",
+    "retry": "Retry",
+    "send": "Send",
+    "confirm": "Confirm",
+    "create": "Create",
+    "share": "Share",
+    "edit": "Edit",
+    "delete": "Delete",
+    "block": "Block",
+    "unblock": "Unblock",
+    "report": "Report",
+    "copy": "Copy",
+    "loading": "Loading...",
+    "no_data": "No data",
+    "search": "Search",
+    "apply": "Apply",
+    "clear": "Clear",
+    "done": "Done",
+    "next": "Next",
+    "back": "Back",
+    "skip": "Skip",
+    "see_all": "See All",
+    "filter": "Filter",
+    "sort": "Sort",
+    "errors": {
+      "general": "An error occurred",
+      "network": "No internet connection",
+      "timeout": "Connection timed out",
+      "required": "This field is required",
+      "invalid_email": "Invalid email address",
+      "wrong_password": "Wrong password",
+      "permission_denied": "Permission denied"
+    },
+    "time": {
+      "just_now": "now",
+      "minutes_ago": "${count} min ago",
+      "hours_ago": "${count} hours ago",
+      "days_ago": "${count} days ago",
+      "live": "LIVE"
+    },
+    "numbers": {
+      "k": "K",
+      "m": "M",
+      "b": "B"
+    }
+  },
+  "navigation": {
+    "home": "Home",
+    "explore": "Explore",
+    "market": "Marketplace",
+    "dating": "Dating",
+    "create": "Create",
+    "profile": "Profile",
+    "settings": "Settings",
+    "notifications": "Notifications",
+    "messages": "Messages"
+  },
+  "auth": {
+    "login": {
+      "title": "Welcome Back",
+      "action": "Sign In",
+      "register_prompt": "Don't have an account? Sign Up",
+      "forgot_password": "Forgot Password?",
+      "social": {
+        "google": "Sign in with Google",
+        "apple": "Sign in with Apple"
+      }
+    },
+    "register": {
+      "title": "Create Account",
+      "action": "Sign Up",
+      "login_prompt": "Already have an account? Sign In",
+      "terms": "Terms and Conditions",
+      "privacy": "Privacy Policy"
+    },
+    "fields": {
+      "email": "Email",
+      "password": "Password",
+      "username": "Username",
+      "full_name": "Full Name",
+      "phone": "Phone Number"
+    }
+  },
+  "stories": {
+    "your_story": "Your Story",
+    "add_to_story": "Add to Story",
+    "viewers": "Viewers",
+    "close_friends": "Close Friends",
+    "send_message": "Send message...",
+    "add_to_highlights": "Add to Highlights"
+  },
+  "post": {
+    "new_post": "New Post",
+    "detail_title": "Post Detail",
+    "pinned": "Pinned Post",
+    "thread": "Thread",
+    "placeholder": "What's happening?",
+    "stats": {
+      "likes": "${count} likes",
+      "comments": "${count} comments",
+      "shares": "${count} shares",
+      "views": "${count} views"
+    },
+    "actions": {
+      "like": "Like",
+      "comment": "Comment",
+      "repost": "Repost",
+      "quote": "Quote",
+      "share_via": "Share via...",
+      "save_collection": "Save to Collection"
+    },
+    "poll": {
+      "title": "Poll",
+      "question_placeholder": "Ask a question...",
+      "vote": "Vote",
+      "end_now": "End Poll"
+    }
+  },
+  "market": {
+    "title": "Marketplace",
+    "create_listing": "Create Listing",
+    "price": "Price",
+    "free": "Free",
+    "condition": {
+      "title": "Condition",
+      "new": "New",
+      "like_new": "Like New",
+      "good": "Good",
+      "fair": "Fair",
+      "poor": "Poor"
+    },
+    "category": "Category",
+    "location": "Location",
+    "seller_description": "Seller Description",
+    "contact_seller": "Contact Seller",
+    "make_offer": "Make Offer",
+    "sold": "Sold",
+    "filters": {
+      "price_range": "Price Range",
+      "min_price": "Min Price",
+      "max_price": "Max Price"
+    }
+  },
+  "dating": {
+    "title": "Matches",
+    "its_a_match": "It's a Match! 🎉",
+    "match_subtitle": "You and ${name} liked each other.",
+    "start_chat": "Start Chat",
+    "keep_swiping": "Keep Swiping",
+    "super_like": "Super Like",
+    "bio_placeholder": "About yourself...",
+    "interests": "Interests",
+    "preferences": {
+      "distance": "Distance",
+      "age_range": "Age Range",
+      "show_me": "Show Me",
+      "men": "Men",
+      "women": "Women",
+      "everyone": "Everyone"
+    }
+  },
+  "stream": {
+    "start_live": "Go Live",
+    "end_live": "End Stream",
+    "viewers": "Viewers",
+    "live_chat": "Live Chat",
+    "subscribe": "Subscribe",
+    "subscribed": "Subscribed",
+    "donate": "Donate",
+    "quality": "Quality",
+    "chat_placeholder": "Say something...",
+    "host_controls": "Host Controls"
+  },
+  "search": {
+    "placeholder": "Search people, topics or items",
+    "trending": "Trending",
+    "recent": "Recent",
+    "people": "People",
+    "tags": "Tags",
+    "places": "Places"
+  },
+  "profile": {
+    "edit": "Edit Profile",
+    "followers": "Followers",
+    "following": "Following",
+    "posts": "Posts",
+    "media": "Media",
+    "verified": "Verified Account",
+    "reviews": "Reviews",
+    "join_date": "Joined ${date}",
+    "actions": {
+      "follow": "Follow",
+      "unfollow": "Unfollow",
+      "message": "Message",
+      "block": "Block",
+      "report": "Report"
+    },
+    "settings": {
+      "title": "Settings",
+      "account": "Account",
+      "privacy": "Privacy",
+      "notifications": "Notifications",
+      "theme": "Theme",
+      "language": "Language",
+      "logout": "Logout"
+    }
+  },
+  "notifications": {
+    "title": "Notifications",
+    "types": {
+      "like": "liked your post",
+      "comment": "commented on your post",
+      "follow": "started following you",
+      "mention": "mentioned you",
+      "match": "You have a new match!",
+      "price_drop": "Price dropped on an item you liked",
+      "live": "started a live stream"
+    }
+  }
+}

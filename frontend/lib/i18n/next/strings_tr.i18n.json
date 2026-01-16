@@ -1,0 +1,224 @@
+{
+  "common": {
+    "ok": "Tamam",
+    "save": "Kaydet",
+    "cancel": "İptal",
+    "retry": "Tekrar Dene",
+    "send": "Gönder",
+    "confirm": "Onayla",
+    "create": "Oluştur",
+    "share": "Paylaş",
+    "edit": "Düzenle",
+    "delete": "Sil",
+    "block": "Engelle",
+    "unblock": "Engeli Kaldır",
+    "report": "Bildir",
+    "copy": "Kopyala",
+    "loading": "Yükleniyor...",
+    "no_data": "Veri yok",
+    "search": "Ara",
+    "apply": "Uygula",
+    "clear": "Temizle",
+    "done": "Bitti",
+    "next": "İleri",
+    "back": "Geri",
+    "skip": "Atla",
+    "see_all": "Tümünü Gör",
+    "filter": "Filtrele",
+    "sort": "Sırala",
+    "errors": {
+      "general": "Bir hata oluştu",
+      "network": "İnternet bağlantısı yok",
+      "timeout": "Bağlantı zaman aşımına uğradı",
+      "required": "Bu alan zorunludur",
+      "invalid_email": "Geçersiz e-posta adresi",
+      "wrong_password": "Yanlış şifre",
+      "permission_denied": "İzin reddedildi"
+    },
+    "time": {
+      "just_now": "şimdi",
+      "minutes_ago": "${count} dk önce",
+      "hours_ago": "${count} saat önce",
+      "days_ago": "${count} gün önce",
+      "live": "CANLI"
+    },
+    "numbers": {
+      "k": "B",
+      "m": "M",
+      "b": "Mr"
+    }
+  },
+  "navigation": {
+    "home": "Ana Sayfa",
+    "explore": "Keşfet",
+    "market": "İlanlar",
+    "dating": "Eşleşme",
+    "create": "Oluştur",
+    "profile": "Profil",
+    "settings": "Ayarlar",
+    "notifications": "Bildirimler",
+    "messages": "Mesajlar"
+  },
+  "auth": {
+    "login": {
+      "title": "Tekrar Hoş Geldiniz",
+      "action": "Giriş Yap",
+      "register_prompt": "Hesabın yok mu? Kayıt Ol",
+      "forgot_password": "Şifremi Unuttum?",
+      "social": {
+        "google": "Google ile giriş yap",
+        "apple": "Apple ile giriş yap"
+      }
+    },
+    "register": {
+      "title": "Hesap Oluştur",
+      "action": "Kayıt Ol",
+      "login_prompt": "Zaten hesabın var mı? Giriş Yap",
+      "terms": "Şartlar ve Koşullar",
+      "privacy": "Gizlilik Politikası"
+    },
+    "fields": {
+      "email": "E-posta",
+      "password": "Şifre",
+      "username": "Kullanıcı Adı",
+      "full_name": "Ad Soyad",
+      "phone": "Telefon Numarası"
+    }
+  },
+  "stories": {
+    "your_story": "Hikayen",
+    "add_to_story": "Hikayene Ekle",
+    "viewers": "Görüntüleyenler",
+    "close_friends": "Yakın Arkadaşlar",
+    "send_message": "Mesaj gönder...",
+    "add_to_highlights": "Öne Çıkanlara Ekle"
+  },
+  "post": {
+    "new_post": "Yeni Gönderi",
+    "detail_title": "Gönderi Detayı",
+    "pinned": "Sabitlenmiş Gönderi",
+    "thread": "Zincir",
+    "placeholder": "Neler oluyor?",
+    "stats": {
+      "likes": "${count} beğeni",
+      "comments": "${count} yorum",
+      "shares": "${count} paylaşım",
+      "views": "${count} görüntülenme"
+    },
+    "actions": {
+      "like": "Beğen",
+      "comment": "Yorum Yap",
+      "repost": "Yeniden Gönder",
+      "quote": "Alıntıla",
+      "share_via": "Şununla paylaş...",
+      "save_collection": "Koleksiyona Kaydet"
+    },
+    "poll": {
+      "title": "Anket",
+      "question_placeholder": "Bir soru sor...",
+      "vote": "Oy Ver",
+      "end_now": "Anketi Bitir"
+    }
+  },
+  "market": {
+    "title": "Pazar Yeri",
+    "create_listing": "İlan Ver",
+    "price": "Fiyat",
+    "free": "Ücretsiz",
+    "condition": {
+      "title": "Durum",
+      "new": "Sıfır",
+      "like_new": "Yeni Gibi",
+      "good": "İyi",
+      "fair": "Orta",
+      "poor": "Kötü"
+    },
+    "category": "Kategori",
+    "location": "Konum",
+    "seller_description": "Satıcı Açıklaması",
+    "contact_seller": "Satıcıyla İletişime Geç",
+    "make_offer": "Teklif Ver",
+    "sold": "Satıldı",
+    "filters": {
+      "price_range": "Fiyat Aralığı",
+      "min_price": "Min Fiyat",
+      "max_price": "Maks Fiyat"
+    }
+  },
+  "dating": {
+    "title": "Eşleşmeler",
+    "its_a_match": "Eşleşme Var! 🎉",
+    "match_subtitle": "Siz ve ${name} birbirinizi beğendiniz.",
+    "start_chat": "Sohbete Başla",
+    "keep_swiping": "Kaydırmaya Devam Et",
+    "super_like": "Süper Beğeni",
+    "bio_placeholder": "Kendinden bahset...",
+    "interests": "İlgi Alanları",
+    "preferences": {
+      "distance": "Mesafe",
+      "age_range": "Yaş Aralığı",
+      "show_me": "Bana Göster",
+      "men": "Erkekler",
+      "women": "Kadınlar",
+      "everyone": "Herkes"
+    }
+  },
+  "stream": {
+    "start_live": "Canlı Yayın Başlat",
+    "end_live": "Yayını Bitir",
+    "viewers": "İzleyici",
+    "live_chat": "Canlı Sohbet",
+    "subscribe": "Abone Ol",
+    "subscribed": "Abone Olundu",
+    "donate": "Bağış Yap",
+    "quality": "Görüntü Kalitesi",
+    "chat_placeholder": "Sohbete bir şeyler yaz...",
+    "host_controls": "Yayıncı Kontrolleri"
+  },
+  "search": {
+    "placeholder": "Kişi, konu veya ilan ara",
+    "trending": "Trendler",
+    "recent": "Son Aramalar",
+    "people": "Kişiler",
+    "tags": "Etiketler",
+    "places": "Yerler"
+  },
+  "profile": {
+    "edit": "Profili Düzenle",
+    "followers": "Takipçiler",
+    "following": "Takip Edilen",
+    "posts": "Gönderiler",
+    "media": "Medya",
+    "verified": "Onaylı Hesap",
+    "reviews": "Değerlendirmeler",
+    "join_date": "${date} tarihinde katıldı",
+    "actions": {
+      "follow": "Takip Et",
+      "unfollow": "Takipten Çık",
+      "message": "Mesaj",
+      "block": "Engelle",
+      "report": "Bildir"
+    },
+    "settings": {
+      "title": "Ayarlar",
+      "account": "Hesap",
+      "privacy": "Gizlilik",
+      "notifications": "Bildirimler",
+      "theme": "Tema",
+      "language": "Dil",
+      "logout": "Çıkış Yap"
+    }
+  },
+  "notifications": {
+    "title": "Bildirimler",
+    "types": {
+      "like": "gönderini beğendi",
+      "comment": "gönderine yorum yaptı",
+      "follow": "seni takip etmeye başladı",
+      "mention": "senden bahsetti",
+      "match": "Yeni bir eşleşmen var!",
+      "price_drop": "Favori ilanının fiyatı düştü",
+      "live": "canlı yayına başladı"
+    }
+  }
+}

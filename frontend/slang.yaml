@@ -1,0 +1,9 @@
+base_locale: tr
+fallback_strategy: base_locale
+input_directory: lib/i18n
+input_file_pattern: .i18n.json
+output_directory: lib/core/localization/generated
+output_file_name: strings.g.dart
+namespaces: true
+translate_var: t
+key_case: snake

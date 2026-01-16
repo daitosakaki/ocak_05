@@ -1,0 +1,238 @@
+{
+  "general": {
+    "save": "Kaydet",
+    "cancel": "İptal",
+    "error": "Bir hata oluştu",
+    "retry": "Tekrar Dene",
+    "send": "Gönder",
+    "confirm": "Onayla",
+    "noData": "Veri yok",
+    "ok": "Tamam",
+    "time": {
+      "justNow": "şimdi",
+      "minutesAgo": "${count} dk önce",
+      "hoursAgo": "${count} saat önce",
+      "daysAgo": "${count} gün önce"
+    }
+  },
+  "navigation": {
+    "home": "Ana Sayfa",
+    "explore": "Keşfet",
+    "create": "Oluştur",
+    "profile": "Profil",
+    "settings": "Ayarlar",
+    "notifications": "Bildirimler",
+    "messages": "Mesajlar"
+  },
+  "auth": {
+    "login": {
+      "title": "Tekrar Hoş Geldiniz",
+      "email_hint": "E-postanızı girin",
+      "password_hint": "Şifrenizi girin",
+      "button": "Giriş Yap",
+      "first_name": "Ad",
+      "last_name": "Soyad",
+      "register": "Kayıt Ol",
+      "forgot_password": "Şifremi Unuttum?",
+      "or": "Veya",
+      "google": "Google",
+      "username": "Kullanıcı Adı",
+      "sign_in_with_google": "Google ile giriş yap",
+      "sign_in_with_apple": "Apple ile giriş yap"
+    },
+    "register": {
+      "title": "Hesap Oluştur",
+      "button": "Kayıt Ol",
+      "create_account": "Hesap Oluştur",
+      "first_name": "Ad",
+      "last_name": "Soyad",
+      "email_hint": "E-postanızı girin",
+      "password_hint": "Şifrenizi girin",
+      "confirm_password_hint": "Şifrenizi onaylayın",
+      "login": "Giriş Yap",
+      "or": "Veya",
+      "google": "Google",
+      "apple": "Apple",
+      "username": "Kullanıcı Adı",
+      "sign_in_with_google": "Google ile giriş yap",
+      "sign_in_with_apple": "Apple ile giriş yap",
+      "terms_and_conditions": "Şartlar ve Koşullar",
+      "privacy_policy": "Gizlilik Politikası",
+      "already_have_account": "Zaten bir hesabınız var mı?",
+      "password_min_length": "Şifre en az 6 karakter olmalıdır",
+      "password_again": "Şifre Tekrar",
+      "passwords_do_not_match": "Şifreler eşleşmiyor",
+      "username_min_length": "Kullanıcı adı en az 3 karakter olmalıdır",
+      "username_no_spaces": "Kullanıcı adı boşluk içeremez",
+      "username_taken": "Kullanıcı adı alınmış",
+      "social_login_failed": "Sosyal giriş başarısız",
+      "required_field": "Bu alan zorunludur",
+      "invalid_email": "Geçersiz e-posta adresi",
+      "user_not_found": "Kullanıcı bulunamadı",
+      "wrong_password": "Yanlış şifre"
+    },
+    "errors": {
+      "userNotFound": "Kullanıcı bulunamadı.",
+      "wrongPassword": "Şifre yanlış.",
+      "requiredField": "Bu alan zorunludur",
+      "invalidEmail": "Geçersiz e-posta adresi",
+      "shortPassword": "Şifre çok kısa",
+      "usernameMinLength": "Kullanıcı adı en az 3 karakter olmalıdır",
+      "usernameNoSpaces": "Kullanıcı adı boşluk içeremez",
+      "usernameTaken": "Kullanıcı adı alınmış",
+      "socialLoginFailed": "Sosyal giriş başarısız"
+    }
+  },
+  "user": {
+    "user_name": "Kullanıcı Adı",
+    "first_name": "Ad",
+    "last_name": "Soyad",
+    "errors": {
+      "updateFailed": "Profil güncellenemedi",
+      "imageUploadFailed": "Resim yüklenemedi"
+    },
+    "block_success": "Kullanıcı başarıyla engellendi",
+    "report_success": "Rapor başarıyla gönderildi",
+    "block": "Engelle",
+    "unblock": "Engeli Kaldır",
+    "follow": "Takip Et",
+    "following": "Takip Ediliyor",
+    "follow_requests": "Takip İstekleri",
+    "accept": "Kabul Et",
+    "reject": "Reddet",
+    "unfollow": "Takipten Çık",
+    "unfollow_success": "Kullanıcı takipten çıkarıldı",
+    "follow_success": "Kullanıcı takip edildi",
+    "follow_request_sent": "Takip isteği gönderildi",
+    "requested": "İstek Gönderildi",
+    "followers": "Takipçiler",
+    "edit_profile": "Profili Düzenle",
+    "block_confirm": "${name} adlı kullanıcıyı engellemek istediğinize emin misiniz?",
+    "unblock_confirm": "${name} adlı kullanıcının engelini kaldırmak istediğinize emin misiniz?",
+    "report": "Bildir",
+    "report_reason": "Bildirme Nedeni",
+    "report_description": "Bildirme Açıklaması",
+    "user_is_blocked": "Bu kullanıcı engellendi",
+    "delete_account": "Hesabı Sil",
+    "delete_account_confirmation": "Hesabınızı silmek istediğinize emin misiniz?",
+    "delete_account_success": "Hesap başarıyla silindi",
+    "delete_account_error": "Hesap silinirken hata oluştu",
+    "bookmarks": "Kaydedilenler"
+  },
+  "social": {
+    "explore": {
+      "title": "Keşfet"
+    },
+    "feed": {
+      "empty": "Henüz gönderi yok. İlk paylaşan sen ol!"
+    },
+    "post": {
+      "likes": "${count} beğeni",
+      "comments": "${count} yorum",
+      "detailTitle": "Gönderi detayı",
+      "actions": {
+        "copyText": "Metni kopyala",
+        "report": "Bildir",
+        "delete": "Sil",
+        "repost": "Yeniden Gönder",
+        "quote": "Alıntıla",
+        "reported": "Gönderi bildirildi.",
+        "deleted": "Gönderi silindi.",
+        "reposted": "Yeniden gönderildi."
+      }
+    }
+  },
+  "media": {
+    "gallery": "Galeri",
+    "camera": "Kamera"
+  },
+  "profile": {
+    "edit_profile": "Profili Düzenle",
+    "bookmarks": "Kaydedilenler",
+    "bio": "Biyografi",
+    "followers": "Takipçiler",
+    "following": "Takip Edilen",
+    "web_site": "Web Sitesi",
+    "noBookmarks": "Henüz kaydedilen yok",
+    "settings": {
+      "title": "Ayarlar",
+      "dark_mode": "Karanlık Mod",
+      "language": "Dil",
+      "logout": "Çıkış Yap",
+      "delete_account": "Hesabı Sil",
+      "delete_account_confirmation": "Hesabınızı silmek istediğinize emin misiniz?"
+    },
+    "update_success": "Profil başarıyla güncellendi!"
+  },
+  "numbers": {
+    "k": "B",
+    "m": "M",
+    "b": "Mr"
+  },
+  "notifications": {
+    "title": "Bildirimler",
+    "empty": "Henüz bir bildirim yok",
+    "markAllRead": "Hepsini okundu işaretle",
+    "types": {
+      "like": "gönderini beğendi.",
+      "comment": "gönderine yorum yaptı:",
+      "follow": "seni takip etmeye başladı.",
+      "system": "Sistem bildirimi"
+    }
+  },
+  "post": {
+    "the_post_has_been_deleted": "Gönderi silindi.",
+    "the_post_has_been_reposted": "Gönderi tekrarlandı.",
+    "the_post_has_been_quoted": "Gönderi alıntılandı.",
+    "the_post_has_been_reported": "Gönderi raporlandı.",
+    "the_post_has_been_blocked": "Gönderi engellendi.",
+    "the_post_has_been_unblocked": "Gönderi engeli kaldırıldı.",
+    "the_post_has_been_edited": "Gönderi düzenlendi.",
+    "the_post_has_been_shared": "Gönderi paylaşıldı.",
+    "new_post": "Yeni gönderi",
+    "what_would_you_like_to_share": "Ne paylaşmak istiyorsun?",
+    "gallery": "Galeri",
+    "camera": "Kamera",
+    "video": "Video",
+    "edit": "Düzenle",
+    "detail": "Gönderi detayı",
+    "create": "Oluştur",
+    "share": "Paylaş",
+    "placeholder": "Neler oluyor?",
+    "success": "Gönderi paylaşıldı! 🚀",
+    "video_selected": "Video dosyası seçildi",
+    "poll": {
+      "poll": "Anket",
+      "question_hint": "Anket sorusu sor...",
+      "option_hint": "@. Seçenek",
+      "add_option": "Seçenek Ekle",
+      "remove_poll": "Anketi Kaldır",
+      "remove_option": "Seçeneği Sil",
+      "question": "Soru",
+      "options": "Seçenekler",
+      "duration": "Süre",
+      "poll_duration": "Anket Süresi",
+      "minutes": "Dakika",
+      "hours": "Saat",
+      "days": "Gün",
+      "total_minutes": "Toplam dakika",
+      "total_hours": "Toplam saat",
+      "total_days": "Toplam gün",
+      "question_required": "Soru zorunludur",
+      "options_required": "En az iki seçenek gereklidir",
+      "duration_required": "Süre zorunludur",
+      "poll_created": "Anket oluşturuldu",
+      "poll_updated": "Anket güncellendi",
+      "poll_deleted": "Anket silindi",
+      "poll_error": "Anket oluşturulamadı",
+      "poll_updated_error": "Anket güncellenemedi",
+      "poll_deleted_error": "Anket silinemedi"
+    }
+  },
+  "error": {
+    "something_went_wrong": "Bir şeyler yanlış gitti",
+    "please_try_again": "Lütfen tekrar deneyin",
+    "no_internet_connection": "İnternet bağlantısı yok",
+    "no_data": "Veri yok"
+  }
+}

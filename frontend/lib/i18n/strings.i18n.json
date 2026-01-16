@@ -1,0 +1,239 @@
+{
+  "general": {
+    "save": "Save",
+    "cancel": "Cancel",
+    "error": "An error occurred",
+    "retry": "Retry",
+    "send": "Send",
+    "confirm": "Confirm",
+    "noData": "No data",
+    "ok": "OK",
+    "time": {
+      "justNow": "now",
+      "minutesAgo": "${count} min ago",
+      "hoursAgo": "${count} hours ago",
+      "daysAgo": "${count} days ago"
+    }
+  },
+  "navigation": {
+    "home": "Home",
+    "explore": "Explore",
+    "create": "Create",
+    "profile": "Profile",
+    "settings": "Settings",
+    "notifications": "Notifications",
+    "messages": "Messages"
+  },
+  "auth": {
+    "login": {
+      "title": "Welcome Back",
+      "email_hint": "Enter your email",
+      "password_hint": "Enter your password",
+      "button": "Sign In",
+      "first_name": "First Name",
+      "last_name": "Last Name",
+      "register": "Register",
+      "forgot_password": "Forgot Password?",
+      "or": "Or",
+      "google": "Google",
+      "username": "Username",
+      "sign_in_with_google": "Sign in with Google",
+      "sign_in_with_apple": "Sign in with Apple"
+    },
+    "register": {
+      "title": "Create Account",
+      "button": "Sign Up",
+      "create_account": "Create Account",
+      "first_name": "First Name",
+      "last_name": "Last Name",
+      "email_hint": "Enter your email",
+      "password_hint": "Enter your password",
+      "confirm_password_hint": "Confirm your password",
+      "login": "Login",
+      "or": "Or",
+      "google": "Google",
+      "apple": "Apple",
+      "username": "Username",
+      "register": "Register",
+      "sign_in_with_google": "Sign in with Google",
+      "sign_in_with_apple": "Sign in with Apple",
+      "terms_and_conditions": "Terms and Conditions",
+      "privacy_policy": "Privacy Policy",
+      "already_have_account": "Already have an account?",
+      "password_min_length": "Password must be at least 6 characters long",
+      "password_again": "Password Again",
+      "passwords_do_not_match": "Passwords do not match",
+      "username_min_length": "Username must be at least 3 characters long",
+      "username_no_spaces": "Username cannot contain spaces",
+      "username_taken": "Username is already taken",
+      "social_login_failed": "Social login failed",
+      "required_field": "This field is required",
+      "invalid_email": "Invalid email address",
+      "user_not_found": "User not found",
+      "wrong_password": "Wrong password"
+    },
+    "errors": {
+      "userNotFound": "User not found.",
+      "wrongPassword": "Password is incorrect.",
+      "requiredField": "This field is required",
+      "invalidEmail": "Invalid email address",
+      "shortPassword": "Password is too short",
+      "usernameMinLength": "Username must be at least 3 characters long",
+      "usernameNoSpaces": "Username cannot contain spaces",
+      "usernameTaken": "Username is already taken",
+      "socialLoginFailed": "Social login failed"
+    }
+  },
+  "user": {
+    "user_name": "User Name",
+    "first_name": "First Name",
+    "last_name": "Last Name",
+    "errors": {
+      "updateFailed": "Profile update failed",
+      "imageUploadFailed": "Image upload failed"
+    },
+    "block_success": "User blocked successfully",
+    "report_success": "Report sent successfully",
+    "block": "Block",
+    "unblock": "Unblock",
+    "follow": "Follow",
+    "following": "Following",
+    "follow_requests": "Follow Requests",
+    "accept": "Accept",
+    "reject": "Reject",
+    "unfollow": "Unfollow",
+    "unfollow_success": "User unfollowed successfully",
+    "follow_success": "User followed successfully",
+    "follow_request_sent": "Follow request sent",
+    "requested": "Requested",
+    "followers": "Followers",
+    "edit_profile": "Edit Profile",
+    "block_confirm": "Are you sure you want to block ${name}?",
+    "unblock_confirm": "Are you sure you want to unblock ${name}?",
+    "report": "Report",
+    "report_reason": "Report Reason",
+    "report_description": "Report Description",
+    "user_is_blocked": "This user is blocked",
+    "delete_account": "Delete Account",
+    "delete_account_confirmation": "Are you sure you want to delete your account?",
+    "delete_account_success": "Account deleted successfully",
+    "delete_account_error": "Error deleting account",
+    "bookmarks": "Bookmarks"
+  },
+  "social": {
+    "explore": {
+      "title": "Explore"
+    },
+    "feed": {
+      "empty": "No posts yet. Be the first one!"
+    },
+    "post": {
+      "likes": "${count} likes",
+      "comments": "${count} comments",
+      "detailTitle": "Post detail",
+      "actions": {
+        "copyText": "Copy text",
+        "report": "Report",
+        "delete": "Delete",
+        "repost": "Repost",
+        "quote": "Quote",
+        "reported": "Post reported.",
+        "deleted": "Post deleted.",
+        "reposted": "Reposted."
+      }
+    }
+  },
+  "media": {
+    "gallery": "Gallery",
+    "camera": "Camera"
+  },
+  "profile": {
+    "edit_profile": "Edit Profile",
+    "bookmarks": "Bookmarks",
+    "bio": "Bio",
+    "followers": "Followers",
+    "following": "Following",
+    "web_site": "Web Site",
+    "noBookmarks": "No bookmarks yet",
+    "settings": {
+      "title": "Settings",
+      "dark_mode": "Dark Mode",
+      "language": "Language",
+      "logout": "Logout",
+      "delete_account": "Delete Account",
+      "delete_account_confirmation": "Are you sure you want to delete your account?"
+    },
+    "update_success": "Profile updated successfully!"
+  },
+  "numbers": {
+    "k": "K",
+    "m": "M",
+    "b": "B"
+  },
+  "notifications": {
+    "title": "Notifications",
+    "empty": "No notifications yet",
+    "markAllRead": "Mark all as read",
+    "types": {
+      "like": "liked your post.",
+      "comment": "commented on your post:",
+      "follow": "started following you.",
+      "system": "System notification"
+    }
+  },
+  "post": {
+    "the_post_has_been_deleted": "The post has been deleted.",
+    "the_post_has_been_reposted": "The post has been reposted.",
+    "the_post_has_been_quoted": "The post has been quoted.",
+    "the_post_has_been_reported": "The post has been reported.",
+    "the_post_has_been_blocked": "The post has been blocked.",
+    "the_post_has_been_unblocked": "The post has been unblocked.",
+    "the_post_has_been_edited": "The post has been edited.",
+    "the_post_has_been_shared": "The post has been shared.",
+    "new_post": "New Post",
+    "what_would_you_like_to_share": "What would you like to share?",
+    "gallery": "Gallery",
+    "camera": "Camera",
+    "video": "Video",
+    "edit": "Edit",
+    "detail": "Post Detail",
+    "create": "Create",
+    "share": "Share",
+    "placeholder": "What's happening?",
+    "success": "Post shared! 🚀",
+    "video_selected": "Video file selected",
+    "poll": {
+      "poll": "Poll",
+      "question_hint": "Ask a question...",
+      "option_hint": "Option @",
+      "add_option": "Add Option",
+      "remove_poll": "Remove Poll",
+      "remove_option": "Remove Option",
+      "question": "Question",
+      "options": "Options",
+      "duration": "Duration",
+      "poll_duration": "Poll Duration",
+      "minutes": "Minutes",
+      "hours": "Hours",
+      "days": "Days",
+      "total_minutes": "Total minutes",
+      "total_hours": "Total hours",
+      "total_days": "Total days",
+      "question_required": "Question is required",
+      "options_required": "At least two options are required",
+      "duration_required": "Duration is required",
+      "poll_created": "Poll created",
+      "poll_updated": "Poll updated",
+      "poll_deleted": "Poll deleted",
+      "poll_error": "Could not create poll",
+      "poll_updated_error": "Could not update poll",
+      "poll_deleted_error": "Could not delete poll"
+    }
+  },
+  "error": {
+    "something_went_wrong": "Something went wrong",
+    "please_try_again": "Please try again",
+    "no_internet_connection": "No internet connection",
+    "no_data": "No data"
+  }
+}

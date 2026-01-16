@@ -1,0 +1,41 @@
+{
+  "author": {
+    "$oid": "695955c620e02d9b93542240"
+  },
+  "text": "Bugün hava harika, kod yazmak için mükemmel bir gün! ☕💻 #flutter #coding",
+  "attachments": [
+    {
+      "_id": "65e8a9b1c2d3e4f5a6b7c999",
+      "type": "Image",
+      "url": "https://cdn.example.com/posts/coding_setup.jpg",
+      "previewUrl": "https://cdn.example.com/posts/coding_setup_small.jpg",
+      "width": 1080,
+      "height": 1350,
+      "order": 0
+    }
+  ],
+  "replyTo": null,
+  "rootPost": null,
+  "hashtags": ["flutter", "coding"],
+  "mentions": [],
+  "visibility": "public",
+  "replyPolicy": "everyone",
+  "isDeleted": false,
+  "isEdited": false,
+  "stats": {
+    "viewsCount": 1250,
+    "likesCount": 342,
+    "dislikesCount": 2,
+    "repliesCount": 15,
+    "repostsCount": 8,
+    "bookmarksCount": 45
+  },
+  "location": {
+    "type": "Point",
+    "coordinates": [28.9784, 41.0082], 
+    "name": "İstanbul, Türkiye"
+  },
+  "createdAt": "2026-01-04T09:30:00.000Z",
+  "updatedAt": "2026-01-04T09:30:00.000Z",
+  "__v": 0
+}
